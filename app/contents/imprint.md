@@ -19,12 +19,12 @@ menu:
 
 CHICHI
 {{< block-img class="info-after-tmg" src="/media/images/data/imprint_sk.png" >}}
-Flughafenstr. 50
-12053 Berlin
+Innstr. 31
+12045 Berlin
 
 
 ## Kontakt:
-Telefon: +49 (0) 30 62986005
+Telefon: +49 (0) 30 45021600
 E-Mail: kontakt@chichi.berlin
 
 

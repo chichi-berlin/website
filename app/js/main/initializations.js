@@ -220,8 +220,8 @@ const selectors = {
                 <div class="contact-info">
                     <h3>Fahrradgeschäft</h3>
                     <address>
-                        Flughafenstr. 50<br>
-                        12053 Berlin
+                        Innstr. 31<br>
+                        12045 Berlin
                     </address>
                 </div>
             </div>

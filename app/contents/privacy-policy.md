@@ -13,7 +13,7 @@ src: 'https://datenschutz-generator.de'
 
 ## Geltungsbereich
 
-Diese Datenschutzerklärung klärt Nutzer über die Art, den Umfang und Zwecke der Erhebung und Verwendung personenbezogener Daten durch den verantwortlichen Anbieter *Fahrradgeschäft CHICHI*, Flughafenstr. 50, 12053 Berlin +49 (0) 30 62986005, {{< contact-email >}} auf dieser Website (im folgenden “Angebot”) auf.
+Diese Datenschutzerklärung klärt Nutzer über die Art, den Umfang und Zwecke der Erhebung und Verwendung personenbezogener Daten durch den verantwortlichen Anbieter *Fahrradgeschäft CHICHI*, Innstr. 31, 12045 Berlin +49 (0) 30 45021600, {{< contact-email >}} auf dieser Website (im folgenden “Angebot”) auf.
 
 Die rechtlichen Grundlagen des Datenschutzes finden sich im Bundesdatenschutzgesetz (BDSG) und dem Telemediengesetz (TMG).
 
