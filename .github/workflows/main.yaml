@@ -32,9 +32,9 @@ jobs:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd   # v6.0.2
 
       - name: 'Set up build tooling in runtime'
-        uses: jdx/mise-action@6d1e696aa24c1aa1bcc1adea0212707c71ab78a8    # v3.6.1
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd    # v5.6.1
         with:
-          version: '2026.2.19'
+          version: '2026.12.8'
       - name: 'Install software not available with Mise'
         run: |
           sudo apt update
